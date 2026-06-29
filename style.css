@@ -1,0 +1,208 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Montserrat,sans-serif;
+}
+
+.topbar{
+    background:#f58cab;
+    color:#fff;
+    text-align:center;
+    padding:12px;
+    font-size:14px;
+    font-weight:700;
+}
+
+header{
+    max-width:1200px;
+    margin:auto;
+    padding:25px 30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.social,
+.icons{
+    display:flex;
+    gap:18px;
+    font-size:18px;
+}
+
+.social i{
+    color:#f58cab;
+}
+
+.logo{
+    font-size:58px;
+    font-weight:800;
+}
+
+.logo span{
+    color:#9ddcdd;
+}
+
+nav{
+    display:flex;
+    justify-content:center;
+    gap:45px;
+    margin-top:10px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#000;
+    font-weight:600;
+    font-size:15px;
+}
+
+.hero{
+    text-align:center;
+    padding:120px 20px 220px;
+}
+
+.hero p{
+    color:#777;
+    font-size:22px;
+}
+
+.hero h1{
+    font-size:64px;
+    font-weight:800;
+    margin:15px 0 50px;
+}
+
+.hero button{
+    background:#8fd2d3;
+    color:#fff;
+    border:none;
+    border-radius:12px;
+    padding:18px 70px;
+    font-size:16px;
+    font-weight:700;
+}
+
+.dots{
+    margin-top:20px;
+}
+
+.dots span{
+    width:8px;
+    height:8px;
+    background:#cfcfcf;
+    border-radius:50%;
+    display:inline-block;
+}
+
+.dots .active{
+    width:20px;
+    border-radius:20px;
+    background:#f58cab;
+}
+
+body {
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.how {
+    background: #bfeaea;
+    text-align: center;
+    padding-top: 40px;
+}
+
+.how h2 {
+    font-size: 42px;
+    font-weight: 800;
+    margin: 0 0 40px 0;
+}
+
+.steps {
+    display: flex;
+    justify-content: space-around;
+    max-width: 800px;
+    margin: 0 auto -60px auto;
+}
+
+.pets {
+    width: 100%;
+    display: block;
+}
+
+.reviews {
+    background: #ffffff;
+    position: relative;
+}
+
+.card {
+    max-width: 600px;
+    margin: 0 auto;
+    background: #ffffff;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transform: translateY(-50%);
+}
+
+.card h3 {
+    font-size: 32px;
+    font-weight: 800;
+    margin: 0 0 10px 0;
+}
+
+.stars {
+    margin-bottom: 15px;
+}
+
+.review{
+    position:absolute;
+    left:50%;
+    transform:translateX(-50%);
+    bottom:-90px;
+    background:#fff;
+    width:700px;
+    max-width:90%;
+    padding:35px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+}
+
+.review h3{
+    font-size:48px;
+    font-weight:800;
+    margin-bottom:15px;
+}
+
+.review p{
+    color:#555;
+    line-height:1.6;
+}
+
+@media(max-width:768px){
+
+    header{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    nav{
+        flex-wrap:wrap;
+        gap:15px;
+        padding:0 15px;
+    }
+
+    .logo{
+        font-size:42px;
+    }
+
+    .hero h1{
+        font-size:36px;
+    }
+
+    .review h3{
+        font-size:28px;
+    }
+}
